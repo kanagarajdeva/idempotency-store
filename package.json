@@ -2,6 +2,7 @@
   "name": "idempotency-store",
   "version": "0.1.0",
   "description": "A zero-dependency idempotency store to prevent duplicate webhook processing.",
+"repository": "https://github.com/kanagarajdeva/idempotency-store.git",
   "main": "index.js",
   "types": "index.d.ts",
   "files": [
