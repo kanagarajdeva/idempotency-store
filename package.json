@@ -1,0 +1,23 @@
+{
+  "name": "idempotency-store",
+  "version": "0.1.0",
+  "description": "A zero-dependency idempotency store to prevent duplicate webhook processing.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "idempotency",
+    "webhook",
+    "payment",
+    "cache",
+    "stripe"
+  ],
+  "author": "Deepasri Kanagaraj",
+  "license": "MIT"
+}
