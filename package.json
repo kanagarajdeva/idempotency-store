@@ -9,9 +9,9 @@
     "index.js",
     "index.d.ts"
   ],
-  "scripts": {
-    "test": "node test.js"
-  },
+    "scripts": {
+    "test": "vitest run"
+   },
   "keywords": [
     "idempotency",
     "webhook",
@@ -20,5 +20,8 @@
     "stripe"
   ],
   "author": "Deepasri Kanagaraj",
-  "license": "MIT"
+  "license": "MIT",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
 }
