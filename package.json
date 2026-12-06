@@ -9,9 +9,9 @@
     "index.js",
     "index.d.ts"
   ],
-    "scripts": {
+  "scripts": {
     "test": "vitest run"
-   },
+  },
   "keywords": [
     "idempotency",
     "webhook",
@@ -23,5 +23,8 @@
   "license": "MIT",
   "devDependencies": {
     "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "redis": "^6.4.0"
   }
 }
